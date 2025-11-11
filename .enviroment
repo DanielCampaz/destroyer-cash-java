@@ -1,0 +1,32 @@
+Recuerda que Todas estas actualizaciones son sacadas de Momi
+
+DATABASE_URL="****"
+
+JSON_SECRET_KEY="****"
+JSON_EXPIRES_ADMIN="****h"
+JSON_EXPIRES_SUPADMIN="****h"
+JSON_EXPIRES_WRITE="****h"
+JSON_EXPIRES_USER="****h"
+
+PORT=3000
+
+URL_API="****"
+
+NODE_ENV="****"
+
+NODE_MAILER_PASSWORD="****"
+NODE_MAILER_USER="****"
+NODE_MAILER_NAME_PASSWORD="****"
+
+CLOUD_NAME_CLOUDINARY="****"
+API_KEY_CLOUDINARY="****"
+API_SECRET_CLOUDINARY="****"
+
+CARD_VALIDATE = "****"
+
+SOCKET_ADMIN_ID="****"
+
+DOC_SECURITY_USER="****"
+DOC_SECURITY_PASSWORD="****"
+
+GOOGLE_AUTH_KEY="****"
